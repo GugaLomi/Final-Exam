@@ -1,0 +1,22 @@
+HASH UTILITY - HOW IT WORKS
+
+1. Hash Computation:
+   - Reads file in 4KB chunks (memory efficient)
+   - Computes SHA-256, SHA-1, and MD5 simultaneously
+   - Stores results with metadata in JSON format
+
+2. Integrity Verification:
+   - Loads baseline hashes from JSON
+   - Recomputes hashes of current file
+   - Compares all three hash values
+   - Reports PASS/FAIL with detailed comparison
+
+3. Why Multiple Hash Algorithms?
+   - SHA-256: Strong, collision-resistant (recommended)
+   - SHA-1: Legacy support (deprecated but still used)
+   - MD5: Fast but weak (shown for comparison)
+
+4. Security Implications:
+   - Even 1-byte change produces completely different hash
+   - Demonstrates avalanche effect
+   - Shows importance of hash functions in integrity verification

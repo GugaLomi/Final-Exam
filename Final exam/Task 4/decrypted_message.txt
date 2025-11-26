@@ -1,0 +1,28 @@
+CONFIDENTIAL - INTERNAL MEMO
+
+To: Bob Johnson (Security Team)
+From: Alice Smith (IT Department)
+Date: November 27, 2024
+Subject: Q4 Security Audit Results
+
+Dear Bob,
+
+This message contains sensitive information regarding our Q4 security audit.
+
+KEY FINDINGS:
+- All systems passed penetration testing
+- 2 minor vulnerabilities patched in web server
+- Employee security training completion: 94%
+- No data breaches detected this quarter
+
+RECOMMENDATIONS:
+1. Update firewall rules for external API access
+2. Implement MFA for all admin accounts by Dec 15
+3. Schedule next audit for March 2025
+
+Please review and provide feedback by end of week.
+
+Best regards,
+Alice Smith
+IT Security Manager
+alice@company.com
